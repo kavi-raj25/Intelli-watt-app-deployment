@@ -1,0 +1,31 @@
+<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="iw-fav-grad" x1="10" y1="6" x2="54" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#143A2B" />
+      <stop offset="52%" stop-color="#1B6B47" />
+      <stop offset="100%" stop-color="#2E8B57" />
+    </linearGradient>
+  </defs>
+  <path
+    d="M28.2 5.4C30.55 4.05 33.45 4.05 35.8 5.4L53.8 15.8C56.15 17.15 57.6 19.65 57.6 22.35V41.65C57.6 44.35 56.15 46.85 53.8 48.2L35.8 58.6C33.45 59.95 30.55 59.95 28.2 58.6L10.2 48.2C7.85 46.85 6.4 44.35 6.4 41.65V22.35C6.4 19.65 7.85 17.15 10.2 15.8L28.2 5.4Z"
+    fill="url(#iw-fav-grad)"
+    stroke="#A7F3D0"
+    stroke-opacity="0.45"
+    stroke-width="1.6"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M29.4 9.7C31 8.78 33 8.78 34.6 9.7L49.4 18.25C51 19.18 52 20.9 52 22.75V41.25C52 43.1 51 44.82 49.4 45.75L34.6 54.3C33 55.22 31 55.22 29.4 54.3L14.6 45.75C13 44.82 12 43.1 12 41.25V22.75C12 20.9 13 19.18 14.6 18.25L29.4 9.7Z"
+    stroke="#A7F3D0"
+    stroke-opacity="0.4"
+    stroke-width="1.2"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M44.5 18.5C32.2 18.2 20.5 25.2 18.6 38.2C18 41.8 18.5 44.5 19.2 46.5C21.4 47 24.4 46.8 27.9 45.9C40.2 42.5 45.5 30.8 44.5 18.5Z"
+    fill="#FFFFFF"
+    fill-opacity="0.96"
+  />
+  <path d="M19.2 46.2L15.4 49.6" stroke="#A7F3D0" stroke-width="2.3" stroke-linecap="round" />
+  <path d="M34.3 23L25.6 34H31.3L29.1 42.8L38.2 31.2H32.3L34.3 23Z" fill="#143A2B" />
+</svg>
