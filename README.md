@@ -27,7 +27,7 @@
 
 | Splash Screen | Login / Register | Dashboard |
 | :---: | :---: | :---: |
-| ![Splash Screen](screenshots/splash.png.png) | ![Login Page](screenshots/login,png.png) | ![Dashboard](screenshots/dashboard.png.png) |
+| ![Splash Screen](screenshots/splash.png.png) | ![Login Page](screenshots/login.png.png) | ![Dashboard](screenshots/dashboard.png.png) |
 
 
 ---
